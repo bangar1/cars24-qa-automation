@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Team-BHP (mock) — India's most comprehensive car & bike community</title>
+    <link rel="stylesheet" href="/mock-team-bhp/mock.css" />
+  </head>
+  <body>
+    <header class="tb-topbar">
+      <div class="tb-topbar-inner">
+        <a href="#/" class="tb-brand">
+          <span class="tb-brand-team">Team-</span><span class="tb-brand-bhp">BHP</span>
+        </a>
+        <div class="tb-tagline">India's most comprehensive car &amp; bike community</div>
+        <div class="tb-topbar-right">
+          <button id="tb-login-btn" class="tb-btn tb-btn-ghost">Log In</button>
+          <a href="#/signup" class="tb-btn tb-btn-primary">Sign Up</a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tb-nav">
+      <div class="tb-nav-inner">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/reviews" data-nav="reviews">Official Reviews</a>
+        <a href="#/ownership-reports" data-nav="ownership-reports">Ownership Reports</a>
+        <a href="#/classifieds" data-nav="classifieds">Classifieds</a>
+        <a href="#/signup" data-nav="signup">Register</a>
+        <form id="tb-search-form" class="tb-nav-search">
+          <input id="tb-search-input" class="tb-search-input" type="text" placeholder="Search the forum…" />
+          <button type="submit" class="tb-search-btn">Go</button>
+        </form>
+      </div>
+    </nav>
+
+    <main id="tb-app"></main>
+
+    <footer class="tb-footer">
+      <div class="tb-footer-inner">
+        <span>&copy; 2026 Team-BHP (mock) &mdash; for QA automation testing only</span>
+        <span class="tb-footer-links">
+          <a href="#/">Home</a> &middot;
+          <a href="#/reviews">Reviews</a> &middot;
+          <a href="#/classifieds">Classifieds</a> &middot;
+          <a href="#/signup">Register</a>
+        </span>
+      </div>
+    </footer>
+
+    <div id="tb-toast-root"></div>
+
+    <script type="module" src="/mock-team-bhp/mock.js"></script>
+  </body>
+</html>

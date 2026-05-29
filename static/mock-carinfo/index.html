@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CarInfo (mock) — RC, Challan, FASTag & Insurance</title>
+    <link rel="stylesheet" href="/mock-carinfo/mock.css" />
+  </head>
+  <body>
+    <header class="ci-topbar">
+      <a href="#/" class="ci-brand">
+        <span class="ci-brand-mark">CI</span>
+        <span class="ci-brand-name">CarInfo</span>
+      </a>
+      <nav class="ci-nav">
+        <a href="#/rc" data-nav="rc">RC Lookup</a>
+        <a href="#/challan" data-nav="challan">Challan</a>
+        <a href="#/fastag" data-nav="fastag">FASTag</a>
+        <a href="#/puc" data-nav="puc">PUC</a>
+        <a href="#/insurance" data-nav="insurance">Insurance</a>
+        <a href="#/quotes" data-nav="quotes">Quotes</a>
+      </nav>
+      <div class="ci-topbar-right">
+        <span class="ci-locale-chip">
+          <span class="ci-locale-dot"></span>
+          <span>India</span>
+        </span>
+      </div>
+    </header>
+
+    <main id="ci-app"></main>
+
+    <div id="ci-modal-root"></div>
+    <div id="ci-toast-root"></div>
+
+    <script type="module" src="/mock-carinfo/mock.js"></script>
+  </body>
+</html>

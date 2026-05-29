@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local secrets
+.env
+
+# Run artifacts (screenshots, videos, traces)
+runs/
+*.png
+*.webm
+*.zip
+
+# OS
+.DS_Store

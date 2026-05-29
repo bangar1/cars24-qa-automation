@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cars24 (mock) — Buy used cars online</title>
+    <link rel="stylesheet" href="/mock-cars24/mock.css" />
+  </head>
+  <body>
+    <header class="m-topbar">
+      <a href="#/" class="m-brand">
+        <span class="m-brand-logo">CARS<span class="m-brand-24">24</span></span>
+      </a>
+      <nav class="m-nav">
+        <a href="#/buy" data-nav="buy">Buy used car</a>
+        <a href="#/sell" data-nav="sell">Sell car</a>
+        <a href="#/loans" data-nav="loans">Loans</a>
+        <a href="#/challan" data-nav="challan">Challan</a>
+        <a href="#/car-check" data-nav="car-check">Car check</a>
+        <a href="#/insurance" data-nav="insurance">Insurance</a>
+        <a href="#/wishlist" data-nav="wishlist">Wishlist</a>
+      </nav>
+      <div class="m-topbar-right">
+        <button class="m-city-chip" id="m-city-btn">
+          <span class="m-city-dot"></span>
+          <span id="m-city-label">Bangalore</span>
+        </button>
+        <button id="m-login-btn" class="m-btn m-btn-ghost">Login</button>
+      </div>
+    </header>
+
+    <main id="m-app"></main>
+
+    <div id="m-modal-root"></div>
+    <div id="m-toast-root"></div>
+
+    <script type="module" src="/mock-cars24/mock.js"></script>
+  </body>
+</html>
